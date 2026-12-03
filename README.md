@@ -31,19 +31,21 @@ https://mcp.apify.com/?tools=lmhsolutions/web-page-to-markdown-pdf-to-text,lmhso
 
 ## Tools
 
-| Tool | What it returns | Apify page |
-|---|---|---|
-| Web Page to Markdown & PDF | Clean, LLM-ready Markdown and text from web pages and PDFs (RAG ingestion) | https://apify.com/lmhsolutions/web-page-to-markdown-pdf-to-text |
-| SEC EDGAR | Filings, XBRL financials (revenue, net income, EPS...) and Form 4 insider trades by ticker | https://apify.com/lmhsolutions/sec-edgar-filings |
-| openFDA | Drug/food/device recalls, FAERS adverse events, drug labels, ClinicalTrials.gov studies | https://apify.com/lmhsolutions/openfda-intelligence |
-| PyPI package health | Downloads, versions, license, dependencies and health signals for Python packages | https://apify.com/lmhsolutions/pypi-package-intelligence |
-| npm package health | Downloads, versions, license, dependencies and health signals for npm packages | https://apify.com/lmhsolutions/npm-package-intelligence |
-| Hugging Face Hub | Models, datasets and Spaces with downloads, likes, tags and licenses | https://apify.com/lmhsolutions/huggingface-hub-scraper |
-| Grants.gov | Federal grant opportunities, deadlines, eligibility and agency contacts | https://apify.com/lmhsolutions/grants-gov-scraper |
-| USAspending | Federal contract and grant awards by recipient, agency, NAICS or keyword | https://apify.com/lmhsolutions/usaspending-federal-awards |
-| Company Dossier | Company profile from SEC, UK Companies House and the company website | https://apify.com/lmhsolutions/company-dossier |
-| Company Contact Extractor | Public emails, phones and social links from company websites | https://apify.com/lmhsolutions/company-contact-extractor |
-| Website Change Monitor | Page and price change detection with diffs and alerts | https://apify.com/lmhsolutions/website-change-monitor |
+Prices are pay-per-result in USD (plus a tiny per-run start fee), charged through your Apify account. Apify's free plan includes monthly platform credit, so you can try every tool without a card. Prices as of December 2026; each Apify page shows the current price.
+
+| Tool | What it returns | Price | Apify page |
+|---|---|---|---|
+| Web Page to Markdown & PDF | Clean, LLM-ready Markdown and text from web pages and PDFs (RAG ingestion) | $0.002 / page, $0.004 / PDF | https://apify.com/lmhsolutions/web-page-to-markdown-pdf-to-text |
+| SEC EDGAR | Filings, XBRL financials (revenue, net income, EPS...) and Form 4 insider trades by ticker | $0.003 / result | https://apify.com/lmhsolutions/sec-edgar-filings |
+| openFDA | Drug/food/device recalls, FAERS adverse events, drug labels, ClinicalTrials.gov studies | $0.0015 / record | https://apify.com/lmhsolutions/openfda-intelligence |
+| PyPI package health | Downloads, versions, license, dependencies and health signals for Python packages | $0.0015 / package | https://apify.com/lmhsolutions/pypi-package-intelligence |
+| npm package health | Downloads, versions, license, dependencies and health signals for npm packages | $0.005 / package | https://apify.com/lmhsolutions/npm-package-intelligence |
+| Hugging Face Hub | Models, datasets and Spaces with downloads, likes, tags and licenses | $0.003 / result | https://apify.com/lmhsolutions/huggingface-hub-scraper |
+| Grants.gov | Federal grant opportunities, deadlines, eligibility and agency contacts | $0.004 / opportunity | https://apify.com/lmhsolutions/grants-gov-scraper |
+| USAspending | Federal contract and grant awards by recipient, agency, NAICS or keyword | $0.004 / award | https://apify.com/lmhsolutions/usaspending-federal-awards |
+| Company Dossier | Company profile from SEC, UK Companies House and the company website | $0.03 basic, $0.15 full | https://apify.com/lmhsolutions/company-dossier |
+| Company Contact Extractor | Public emails, phones and social links from company websites | $0.005 / site | https://apify.com/lmhsolutions/company-contact-extractor |
+| Website Change Monitor | Page and price change detection with diffs and alerts | $0.003 / check, $0.02 / change | https://apify.com/lmhsolutions/website-change-monitor |
 
 ## Connect
 
@@ -71,6 +73,15 @@ https://mcp.apify.com/?tools=lmhsolutions/web-page-to-markdown-pdf-to-text,lmhso
     }
   }
 }
+```
+
+### Use just one tool
+
+Want a smaller tool list in your client? Put only the tools you need in `tools=`, comma-separated:
+
+```
+https://mcp.apify.com/?tools=lmhsolutions/sec-edgar-filings
+https://mcp.apify.com/?tools=lmhsolutions/web-page-to-markdown-pdf-to-text,lmhsolutions/pypi-package-intelligence
 ```
 
 Get a token at https://console.apify.com/settings/integrations.
