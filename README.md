@@ -84,7 +84,7 @@ https://mcp.apify.com/?tools=lmhsolutions/sec-edgar-filings
 https://mcp.apify.com/?tools=lmhsolutions/web-page-to-markdown-pdf-to-text,lmhsolutions/pypi-package-intelligence
 ```
 
-Get a token at https://console.apify.com/settings/integrations.
+New to Apify? [Create a free Apify account](https://apify.com?fpr=mh5sz5) (affiliate link: LMH Solutions may earn a commission at no cost to you). Then get a token at https://console.apify.com/settings/integrations.
 
 ## About
 
