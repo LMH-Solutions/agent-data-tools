@@ -25,6 +25,7 @@ https://mcp.apify.com/?tools=lmhsolutions/web-page-to-markdown-pdf-to-text,lmhso
 - "Get Apple's last 8 quarters of revenue and net income from SEC EDGAR, plus any Form 4 insider sales this month."
 - "List FDA drug recalls for semaglutide in the past year and the recruiting Phase 3 trials."
 - "Convert https://example.com/docs and this PDF to clean Markdown for my RAG index."
+- "Here are my top 5 search results for 'how to feed a sourdough starter': fetch them and give me one cited Markdown context with [1]-[5] sources." (research mode)
 - "Compare downloads, license and last release for the npm packages zod, yup and joi."
 - "Find open Grants.gov opportunities for rural broadband closing in the next 60 days."
 - "Which companies won the most USAspending contract dollars under NAICS 541512 last fiscal year?"
@@ -35,7 +36,7 @@ Prices are pay-per-result in USD (plus a tiny per-run start fee), charged throug
 
 | Tool | What it returns | Price | Apify page |
 |---|---|---|---|
-| Web Page to Markdown & PDF | Clean, LLM-ready Markdown and text from web pages and PDFs (RAG ingestion) | $0.002 / page, $0.004 / PDF | https://apify.com/lmhsolutions/web-page-to-markdown-pdf-to-text |
+| Web Page to Markdown & PDF | Clean, LLM-ready Markdown and text from web pages and PDFs (RAG ingestion). Research mode: pass a query plus your search results or URLs, get one cited Markdown context; failed pages are free | $0.002 / page, $0.004 / PDF | https://apify.com/lmhsolutions/web-page-to-markdown-pdf-to-text |
 | SEC EDGAR | Filings, XBRL financials (revenue, net income, EPS...) and Form 4 insider trades by ticker | $0.003 / result | https://apify.com/lmhsolutions/sec-edgar-filings |
 | openFDA | Drug/food/device recalls, FAERS adverse events, drug labels, ClinicalTrials.gov studies | $0.0015 / record | https://apify.com/lmhsolutions/openfda-intelligence |
 | PyPI package health | Downloads, versions, license, dependencies and health signals for Python packages | $0.0015 / package | https://apify.com/lmhsolutions/pypi-package-intelligence |
