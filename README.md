@@ -5,7 +5,7 @@ Remote MCP server with **11 data tools for AI agents**: web page / PDF to Markdo
 - **Official MCP Registry:** `io.github.LMH-Solutions/agent-data-tools`
 - **Transport:** Streamable HTTP (hosted by Apify, nothing to install)
 - **Auth:** `Authorization: Bearer <your Apify API token>` (free Apify account)
-- **Pricing:** pay per result through Apify (no subscription). Example: web page to Markdown is $0.002 per page. See each tool's page for its price.
+- **Pricing:** pay per result through Apify (no subscription). Example: web page to Markdown is $0.0015 per page. See each tool's page for its price.
 
 ## Endpoint
 
@@ -36,7 +36,7 @@ Prices are pay-per-result in USD (plus a tiny per-run start fee), charged throug
 
 | Tool | What it returns | Price | Apify page |
 |---|---|---|---|
-| Web Page to Markdown & PDF | Clean, LLM-ready Markdown and text from web pages and PDFs (RAG ingestion). Research mode: pass a query plus your search results or URLs, get one cited Markdown context; failed pages are free | $0.002 / page, $0.004 / PDF | https://apify.com/lmhsolutions/web-page-to-markdown-pdf-to-text |
+| Web Page to Markdown & PDF | Clean, LLM-ready Markdown and text from web pages and PDFs (RAG ingestion). Research mode: pass a query plus your search results or URLs, get one cited Markdown context; failed pages are free | $0.0015 / page, $0.004 / PDF | https://apify.com/lmhsolutions/web-page-to-markdown-pdf-to-text |
 | SEC EDGAR | Filings, XBRL financials (revenue, net income, EPS...) and Form 4 insider trades by ticker | $0.003 / result | https://apify.com/lmhsolutions/sec-edgar-filings |
 | openFDA | Drug/food/device recalls, FAERS adverse events, drug labels, ClinicalTrials.gov studies | $0.0015 / record | https://apify.com/lmhsolutions/openfda-intelligence |
 | PyPI package health | Downloads, versions, license, dependencies and health signals for Python packages | $0.0015 / package | https://apify.com/lmhsolutions/pypi-package-intelligence |
