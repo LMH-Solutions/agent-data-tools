@@ -45,7 +45,7 @@ Prices are pay-per-result in USD (plus a tiny per-run start fee), charged throug
 | Grants.gov | Federal grant opportunities, deadlines, eligibility and agency contacts | $0.004 / opportunity | https://apify.com/lmhsolutions/grants-gov-scraper |
 | USAspending | Federal contract and grant awards by recipient, agency, NAICS or keyword | $0.004 / award | https://apify.com/lmhsolutions/usaspending-federal-awards |
 | Company Dossier | Company profile from SEC, UK Companies House and the company website | $0.03 basic, $0.15 full | https://apify.com/lmhsolutions/company-dossier |
-| Company Contact Extractor | Public emails, phones and social links from company websites | $0.005 / site | https://apify.com/lmhsolutions/company-contact-extractor |
+| Company Contact Extractor | Public emails, phones and social links from company websites | $0.0009 / site with contacts | https://apify.com/lmhsolutions/company-contact-extractor |
 | Website Change Monitor | Page and price change detection with diffs and alerts | $0.003 / check, $0.02 / change | https://apify.com/lmhsolutions/website-change-monitor |
 
 ## Connect
