@@ -36,7 +36,7 @@ Prices are pay-per-result in USD (plus a tiny per-run start fee), charged throug
 
 | Tool | What it returns | Price | Apify page |
 |---|---|---|---|
-| Web Page to Markdown & PDF | Clean, LLM-ready Markdown and text from web pages and PDFs (RAG ingestion). Research mode: pass a query plus your search results or URLs, get one cited Markdown context; failed pages are free | $0.0015 / page, $0.004 / PDF | https://apify.com/lmhsolutions/web-page-to-markdown-pdf-to-text |
+| Web Page to Markdown & PDF | All-in-one HTML, PDF & .docx to Markdown, multi-page site crawl (LLM crawler), research mode & optional Ed25519 signed provenance; failed pages are free | $0.0015 / page ($0.0004 starting Jan 5, 2027), $0.004 / PDF | https://apify.com/lmhsolutions/web-page-to-markdown-pdf-to-text |
 | SEC EDGAR | Filings, XBRL financials (revenue, net income, EPS...) and Form 4 insider trades by ticker | $0.003 / result | https://apify.com/lmhsolutions/sec-edgar-filings |
 | openFDA | Drug/food/device recalls, FAERS adverse events, drug labels, ClinicalTrials.gov studies | $0.0015 / record | https://apify.com/lmhsolutions/openfda-intelligence |
 | PyPI package health | Downloads, versions, license, dependencies and health signals for Python packages | $0.0015 / package | https://apify.com/lmhsolutions/pypi-package-intelligence |
@@ -45,7 +45,7 @@ Prices are pay-per-result in USD (plus a tiny per-run start fee), charged throug
 | Grants.gov | Federal grant opportunities, deadlines, eligibility and agency contacts | $0.004 / opportunity | https://apify.com/lmhsolutions/grants-gov-scraper |
 | USAspending | Federal contract and grant awards by recipient, agency, NAICS or keyword | $0.004 / award | https://apify.com/lmhsolutions/usaspending-federal-awards |
 | Company Dossier | Company profile from SEC, UK Companies House and the company website | $0.03 basic, $0.15 full | https://apify.com/lmhsolutions/company-dossier |
-| Company Contact Extractor | Public emails, phones and social links from company websites | $0.0009 / site with contacts | https://apify.com/lmhsolutions/company-contact-extractor |
+| Company Contact Extractor | Public company contact details (emails, phones, socials, address) with opt-in MX email verification (`verifyEmails`); empty & failed sites are free | $0.0009 / site with contacts (+ optional $0.0006 / verified email starting Jan 5, 2027) | https://apify.com/lmhsolutions/company-contact-extractor |
 | Website Change Monitor | Page and price change detection with diffs and alerts | $0.003 / check, $0.02 / change | https://apify.com/lmhsolutions/website-change-monitor |
 
 ## Connect
