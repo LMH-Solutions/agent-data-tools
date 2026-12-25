@@ -29,6 +29,7 @@ https://mcp.apify.com/?tools=lmhsolutions/web-page-to-markdown-pdf-to-text,lmhso
 - "Compare downloads, license and last release for the npm packages zod, yup and joi."
 - "Find open Grants.gov opportunities for rural broadband closing in the next 60 days."
 - "Which companies won the most USAspending contract dollars under NAICS 541512 last fiscal year?"
+- "Extract public emails, phone numbers, and LinkedIn profiles for apify.com and linear.app, and MX-verify the emails."
 
 ## Tools
 
@@ -49,6 +50,12 @@ Prices are pay-per-result in USD (plus a tiny per-run start fee), charged throug
 | Website Change Monitor | Page and price change detection with diffs and alerts | $0.003 / check, $0.02 / change | https://apify.com/lmhsolutions/website-change-monitor |
 
 ## Connect
+
+### Claude Code (CLI)
+
+```bash
+claude mcp add --transport http lmh-agent-data-tools "https://mcp.apify.com/?tools=lmhsolutions/web-page-to-markdown-pdf-to-text,lmhsolutions/sec-edgar-filings,lmhsolutions/openfda-intelligence,lmhsolutions/pypi-package-intelligence,lmhsolutions/npm-package-intelligence,lmhsolutions/huggingface-hub-scraper,lmhsolutions/grants-gov-scraper,lmhsolutions/usaspending-federal-awards,lmhsolutions/company-dossier,lmhsolutions/company-contact-extractor,lmhsolutions/website-change-monitor" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+```
 
 ### Claude Desktop / Cursor / VS Code (mcp.json style)
 
