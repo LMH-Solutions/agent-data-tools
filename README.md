@@ -37,7 +37,7 @@ Prices are pay-per-result in USD (plus a tiny per-run start fee), charged throug
 
 | Tool | What it returns | Price | Apify page |
 |---|---|---|---|
-| Web Page to Markdown & PDF | All-in-one HTML, PDF & .docx to Markdown, multi-page site crawl (LLM crawler), research mode & optional Ed25519 signed provenance; failed pages are free | $0.0015 / page ($0.0004 starting Jan 5, 2027), $0.004 / PDF | https://apify.com/lmhsolutions/web-page-to-markdown-pdf-to-text |
+| Web Page to Markdown & PDF | All-in-one HTML, PDF & .docx to Markdown, multi-page site crawl (LLM crawler), research mode, optional Ed25519 signed provenance & opt-in PNG screenshot (`captureScreenshot`, extract mode, 2048 MB memory recommended); failed pages are free | $0.0015 / page ($0.0004 starting Jan 5, 2027), $0.004 / PDF | https://apify.com/lmhsolutions/web-page-to-markdown-pdf-to-text |
 | SEC EDGAR | Filings, XBRL financials (revenue, net income, EPS...) and Form 4 insider trades by ticker | $0.003 / result | https://apify.com/lmhsolutions/sec-edgar-filings |
 | openFDA | Drug/food/device recalls, FAERS adverse events, drug labels, ClinicalTrials.gov studies | $0.0015 / record | https://apify.com/lmhsolutions/openfda-intelligence |
 | PyPI package health | Downloads, versions, license, dependencies and health signals for Python packages | $0.0015 / package | https://apify.com/lmhsolutions/pypi-package-intelligence |
